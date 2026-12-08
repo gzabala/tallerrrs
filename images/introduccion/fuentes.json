@@ -1,0 +1,83 @@
+{
+  "consultado": "2026-12-08",
+  "periodo": "Diciembre de 2026",
+  "ranking": [
+    {
+      "nombre": "PYPL",
+      "descripcion": "Búsquedas de tutoriales en Google Trends",
+      "url": "https://pypl.github.io/PYPL.html",
+      "url_tabla_verificada": "https://pypl.github.io/PYPL.html?directory=true",
+      "atribucion": "Pierre Carbonnelle · CC BY 3.0",
+      "datos": [["Python", 49.89], ["Java", 11.59], ["C/C++", 8.80], ["R", 4.93], ["Ada", 3.31], ["JavaScript", 3.14], ["Objective-C", 2.85], ["Rust", 2.29], ["C#", 1.77], ["PHP", 1.74]]
+    },
+    {
+      "nombre": "TIOBE",
+      "descripcion": "Presencia de los lenguajes en la web",
+      "url": "https://www.tiobe.com/tiobe-index/",
+      "atribucion": "TIOBE Software · www.tiobe.com",
+      "datos": [["Python", 22.49], ["C", 12.13], ["Java", 9.39], ["C++", 8.04], ["C#", 2.99], ["JavaScript", 2.72], ["R", 2.08], ["SQL", 1.77], ["Rust", 1.69], ["PHP", 1.65]]
+    }
+  ],
+  "titulares": [
+    {
+      "archivo": "titular-salud.png",
+      "area": "SALUD",
+      "titulo": "Python en la sanidad: Aplicaciones de la IA en los hospitales",
+      "fuente": "DataCamp",
+      "tipo": "Divulgación",
+      "fecha": "2024-09-11",
+      "fecha_visible": "11 de septiembre de 2024",
+      "url": "https://www.datacamp.com/es/blog/python-in-healthcare-ai-applications-in-hospitals"
+    },
+    {
+      "archivo": "titular-finanzas.png",
+      "area": "FINANZAS",
+      "titulo": "Optimización de carteras con python",
+      "fuente": "Biblioteca Digital · Universidad Nacional de Cuyo",
+      "tipo": "Tesina de grado",
+      "fecha": "2024",
+      "fecha_visible": "2024",
+      "url": "https://bdigital.uncu.edu.ar/20860"
+    },
+    {
+      "archivo": "titular-astronomia.png",
+      "area": "ASTRONOMÍA Y EDUCACIÓN",
+      "titulo": "Aprendizaje Autónomo de la Astronomía con Python y TIC",
+      "fuente": "Revista Docencia Universitaria · UIS",
+      "tipo": "Memoria académica",
+      "fecha": "2024-11-30",
+      "fecha_visible": "30 de noviembre de 2024",
+      "url": "https://revistas.uis.edu.co/index.php/revistadocencia/article/view/15916"
+    },
+    {
+      "archivo": "titular-geografia.png",
+      "area": "GEOGRAFÍA Y MEDIOAMBIENTE",
+      "titulo": "Análisis de un Accidente Marítimo con Python, Spark y Datos Geoespaciales",
+      "fuente": "PyConES 2025 · Esri España",
+      "tipo": "Charla / caso de uso",
+      "fecha": "2025-10-18",
+      "fecha_visible": "18 de octubre de 2025",
+      "url": "https://pretalx.com/pycones-2025/talk/JWWRJ3/"
+    },
+    {
+      "archivo": "titular-agricultura.png",
+      "area": "AGRICULTURA Y ALIMENTACIÓN",
+      "titulo": "AUTOMATIZACIÓN DE CONSULTAS DE DATOS MULTISECTORIALES: EMPLEANDO LA API USDA CON PYTHON EN INVESTIGACIÓN AGROALIMENTARIA",
+      "fuente": "Ciencia e Innovación Agroalimentaria · Universidad de Guanajuato",
+      "tipo": "Artículo científico",
+      "fecha": "2025-07-22",
+      "fecha_visible": "22 de julio de 2025",
+      "url": "https://www.reiagro.ugto.mx/index.php/cia/en/article/view/74"
+    },
+    {
+      "archivo": "titular-ia.png",
+      "area": "INTELIGENCIA ARTIFICIAL",
+      "titulo": "Python y 'machine learning': cómo el lenguaje de programación de moda impulsa el desarrollo de la IA",
+      "fuente": "BBVA · Innovación",
+      "tipo": "Divulgación",
+      "fecha": "2025-05-19",
+      "fecha_visible": "19 de mayo de 2025",
+      "url": "https://www.bbva.com/es/innovacion/python-y-machine-learning-como-el-lenguaje-de-programacion-de-moda-impulsa-el-desarrollo-de-la-ia/"
+    }
+  ]
+}
